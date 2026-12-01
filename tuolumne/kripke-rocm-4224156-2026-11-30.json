@@ -1,0 +1,76 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "kripke",
+  "variant": "+rocm",
+  "system_args": "",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": true,
+    "dependencies_changed": true,
+    "packages": [
+      {
+        "kind": "application",
+        "name": "kripke",
+        "old_version": "2026.10.0",
+        "new_version": "1.2.8",
+        "old_commit": "aeaa69f12ccc52243dbeb41194a08d0be53c4c41",
+        "new_commit": "46563d6d19afe7fdf65fc564638c7ec13615866f",
+        "version_changed": true,
+        "commit_changed": true
+      },
+      {
+        "kind": "dependency",
+        "name": "chai",
+        "old_version": "2026.07.0",
+        "new_version": "2026.07.1",
+        "old_commit": "7ed19adb246d6df796434750d2994b84cd8558e7",
+        "new_commit": "cd2bb603ccd1ff0271bdcb2164448cc6ad6ae5b3",
+        "version_changed": true,
+        "commit_changed": true
+      },
+      {
+        "kind": "dependency",
+        "name": "raja",
+        "old_version": "2026.07.0",
+        "new_version": "2026.07.1",
+        "old_commit": "80d218eba514a6d51bfd99ab6ebd6fbf83a74ca9",
+        "new_commit": "a7230d0fd7b2d8df7433f8f0464e833db42d38df",
+        "version_changed": true,
+        "commit_changed": true
+      },
+      {
+        "kind": "dependency",
+        "name": "umpire",
+        "old_version": "2026.07.1",
+        "new_version": "2026.07.2",
+        "old_commit": "5639f6c1fd4ca1fed7f0f1f48dcbbfbd00899484",
+        "new_commit": "356dd9cf245360c07f9a09fbe39a9f3c83e77f0c",
+        "version_changed": true,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": false,
+    "reason": "No Caliper artifacts found",
+    "metric": "Avg time/rank",
+    "region": "main",
+    "regressed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive, kripke, +rocm]",
+    "id": "4224156",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4224156",
+    "pipeline_id": "798848"
+  },
+  "date": "2026-11-30T15:32:37-08:00",
+  "gitSHA": "916d1c32967447498d10ceb53296a8b150ad6f98"
+}
