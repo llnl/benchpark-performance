@@ -1,0 +1,46 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "py-scaffold",
+  "variant": "+rocm package_manager=spack-pip caliper=time,rocm,rocm-gputime,rccl allocation=torchrun-hpc",
+  "system_args": "rocm=7.2.1",
+  "benchmark_version": "",
+  "status": "Run",
+  "status_changed": true,
+  "run_exit_code": 2,
+  "changes": {
+    "available": true,
+    "application_changed": true,
+    "dependencies_changed": false,
+    "packages": [
+      {
+        "kind": "application",
+        "name": "py-scaffold",
+        "old_version": "main",
+        "new_version": "main",
+        "old_commit": "42d5577c1d1e775dca9dd453fd85384405c7c686",
+        "new_commit": "e99d2cf861ff87dc4236d61c1354d94da9d3d4d7",
+        "version_changed": false,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": false,
+    "reason": "No Caliper artifacts found",
+    "metric": "Avg time/rank",
+    "region": "main",
+    "regressed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive, py-scaffold, SPX, rocm=7.2.1, +rocm package_manager=spack-pip caliper=time,rocm,rocm-gputime,rccl allocation=torchrun-hpc]",
+    "id": "4234799",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4234799",
+    "pipeline_id": "800660"
+  },
+  "date": "2026-12-04T00:03:14-08:00",
+  "gitSHA": "60620edbdea3bdf19e1a5371d43c03db07400d89"
+}

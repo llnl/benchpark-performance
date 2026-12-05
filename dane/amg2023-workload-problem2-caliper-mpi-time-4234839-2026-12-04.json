@@ -1,0 +1,50 @@
+{
+  "checkout": "Nightly",
+  "host": "dane",
+  "benchmark": "amg2023",
+  "variant": "workload=problem2 caliper=mpi,time",
+  "system_args": "",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": false,
+    "dependencies_changed": true,
+    "packages": [
+      {
+        "kind": "dependency",
+        "name": "hypre",
+        "old_version": "3.2.0",
+        "new_version": "3.2.1",
+        "old_commit": "none",
+        "new_commit": "none",
+        "version_changed": true,
+        "commit_changed": false
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": true,
+    "metric": "Avg time/rank",
+    "region": "main",
+    "value": 3.3202356958389996,
+    "regressed": false,
+    "baseline_value": 3.20221311997,
+    "threshold": 0.05,
+    "percent_deviation": 3.6856564959082156,
+    "regression_changed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [dane, llnl-cluster, -N 1 -t 01:00:00 --exclusive --reservation=ci, amg2023, workload=problem2 caliper=mpi,time]",
+    "id": "4234839",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4234839",
+    "pipeline_id": "800660"
+  },
+  "date": "2026-12-04T00:03:14-08:00",
+  "gitSHA": "60620edbdea3bdf19e1a5371d43c03db07400d89"
+}
