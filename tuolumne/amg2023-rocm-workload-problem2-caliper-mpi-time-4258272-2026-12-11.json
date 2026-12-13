@@ -1,0 +1,50 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "amg2023",
+  "variant": "+rocm workload=problem2 caliper=mpi,time",
+  "system_args": "",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": false,
+    "dependencies_changed": true,
+    "packages": [
+      {
+        "kind": "dependency",
+        "name": "caliper",
+        "old_version": "master",
+        "new_version": "master",
+        "old_commit": "ac3d26254e451003ec676ac1df8780a5c1ed4135",
+        "new_commit": "16c98faf9bd24c5826b39ba30907cf0f328c6b16",
+        "version_changed": false,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": true,
+    "metric": "Avg time/rank",
+    "region": "main",
+    "value": 4.8198714806869996,
+    "regressed": false,
+    "baseline_value": 4.974994741151,
+    "threshold": 0.05,
+    "percent_deviation": -3.118058782673435,
+    "regression_changed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive, amg2023, +rocm workload=problem2 caliper=mpi,time, SPX]",
+    "id": "4258272",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4258272",
+    "pipeline_id": "804638"
+  },
+  "date": "2026-12-11T10:03:15-08:00",
+  "gitSHA": "bcf581f9e4db916d123a2a29ba96543a400ba157"
+}
