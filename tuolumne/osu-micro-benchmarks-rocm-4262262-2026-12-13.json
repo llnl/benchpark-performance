@@ -1,0 +1,35 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "osu-micro-benchmarks",
+  "variant": "+rocm",
+  "system_args": "",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": false,
+    "dependencies_changed": false,
+    "packages": [],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": false,
+    "reason": "No Caliper artifacts found",
+    "metric": "Avg time/rank",
+    "region": "main",
+    "regressed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive, osu-micro-benchmarks, +rocm]",
+    "id": "4262262",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4262262",
+    "pipeline_id": "805316"
+  },
+  "date": "2026-12-13T00:03:15-08:00",
+  "gitSHA": "66792c3caa919d74a6fba6b8065494c1a4ce09c7"
+}
