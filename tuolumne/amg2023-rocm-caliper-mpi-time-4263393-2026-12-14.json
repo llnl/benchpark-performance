@@ -1,0 +1,39 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "amg2023",
+  "variant": "+rocm caliper=mpi,time",
+  "system_args": "gpumode=TPX",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": false,
+    "dependencies_changed": false,
+    "packages": [],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": true,
+    "metric": "Avg time/rank",
+    "region": "main",
+    "value": 6.561030588863,
+    "regressed": false,
+    "baseline_value": 6.507813837458001,
+    "threshold": 0.05,
+    "percent_deviation": 0.8177362280815555,
+    "regression_changed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive --setattr=gpumode=TPX --conf=resource.rediscover=true, amg2023, +rocm caliper=mpi,time, TPX, gpumode=TPX]",
+    "id": "4263393",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4263393",
+    "pipeline_id": "805547"
+  },
+  "date": "2026-12-14T00:03:12-08:00",
+  "gitSHA": "66792c3caa919d74a6fba6b8065494c1a4ce09c7"
+}
