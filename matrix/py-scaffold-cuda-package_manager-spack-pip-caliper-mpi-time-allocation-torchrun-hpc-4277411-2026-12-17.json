@@ -1,0 +1,46 @@
+{
+  "checkout": "Nightly",
+  "host": "matrix",
+  "benchmark": "py-scaffold",
+  "variant": "+cuda package_manager=spack-pip caliper=mpi,time allocation=torchrun-hpc",
+  "system_args": "",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": false,
+    "dependencies_changed": true,
+    "packages": [
+      {
+        "kind": "dependency",
+        "name": "caliper",
+        "old_version": "master",
+        "new_version": "master",
+        "old_commit": "16c98faf9bd24c5826b39ba30907cf0f328c6b16",
+        "new_commit": "dd7d881dce91d7fc81fc4fd1885f82a283b4da43",
+        "version_changed": false,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": false,
+    "reason": "benchpark query failed",
+    "metric": "Avg time/rank",
+    "region": "main",
+    "regressed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [matrix, llnl-matrix, -N 1 -t 01:00:00 --exclusive, py-scaffold, +cuda package_manager=spack-pip caliper=mpi,time allocation=torchrun-hpc]",
+    "id": "4277411",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4277411",
+    "pipeline_id": "807763"
+  },
+  "date": "2026-12-17T00:03:09-08:00",
+  "gitSHA": "9fe125d5528cffcb0e8aa5aba498691956edc193"
+}
