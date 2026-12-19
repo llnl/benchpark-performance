@@ -1,0 +1,46 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "rccl-tests",
+  "variant": "+rocm",
+  "system_args": "rocm=7.2.1",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": true,
+    "dependencies_changed": false,
+    "packages": [
+      {
+        "kind": "application",
+        "name": "rccl-tests",
+        "old_version": "develop",
+        "new_version": "develop",
+        "old_commit": "f4189580d0ffc8d4fd1ab0b483cea1870443cd37",
+        "new_commit": "e2b8c1d7cb09c01cda4de1936f6b19339c9e046c",
+        "version_changed": false,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": false,
+    "reason": "No Caliper artifacts found",
+    "metric": "Avg time/rank",
+    "region": "main",
+    "regressed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive, rccl-tests, rocm=7.2.1, +rocm]",
+    "id": "4286132",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4286132",
+    "pipeline_id": "809064"
+  },
+  "date": "2026-12-19T00:03:11-08:00",
+  "gitSHA": "9fe125d5528cffcb0e8aa5aba498691956edc193"
+}
