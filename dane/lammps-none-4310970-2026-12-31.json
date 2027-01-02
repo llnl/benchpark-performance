@@ -1,0 +1,46 @@
+{
+  "checkout": "Nightly",
+  "host": "dane",
+  "benchmark": "lammps",
+  "variant": "",
+  "system_args": "",
+  "benchmark_version": "develop",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": true,
+    "dependencies_changed": false,
+    "packages": [
+      {
+        "kind": "application",
+        "name": "lammps",
+        "old_version": "develop",
+        "new_version": "develop",
+        "old_commit": "721b3d5d37ec71dc0568a95a2c094590ffa3cc39",
+        "new_commit": "5cf3a5fda1a389d8aa91bad5f6abd753a84c89e1",
+        "version_changed": false,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": false,
+    "reason": "No Caliper artifacts found",
+    "metric": "Avg time/rank",
+    "region": "main",
+    "regressed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [dane, llnl-cluster, -N 1 -t 01:00:00 --exclusive --reservation=ci, lammps, develop]",
+    "id": "4310970",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4310970",
+    "pipeline_id": "813830"
+  },
+  "date": "2026-12-31T00:03:08-08:00",
+  "gitSHA": "9fe125d5528cffcb0e8aa5aba498691956edc193"
+}
