@@ -1,0 +1,50 @@
+{
+  "checkout": "Nightly",
+  "host": "tuolumne",
+  "benchmark": "amg2023",
+  "variant": "+rocm caliper=mpi,time",
+  "system_args": "gpumode=TPX",
+  "benchmark_version": "",
+  "status": "Pass",
+  "status_changed": false,
+  "run_exit_code": 0,
+  "changes": {
+    "available": true,
+    "application_changed": false,
+    "dependencies_changed": true,
+    "packages": [
+      {
+        "kind": "dependency",
+        "name": "caliper",
+        "old_version": "master",
+        "new_version": "master",
+        "old_commit": "3e36cab7b74c1b7078d9e855369fd7c3fd9dd98f",
+        "new_commit": "f1061d26808e7dffd30b2992474b4bea2b3b4a1d",
+        "version_changed": false,
+        "commit_changed": true
+      }
+    ],
+    "application_spec_changed": false,
+    "experiment_spec_changed": false,
+    "system_spec_changed": false
+  },
+  "performance": {
+    "available": true,
+    "metric": "Avg time/rank",
+    "region": "main",
+    "value": 6.688843753474999,
+    "regressed": false,
+    "baseline_value": 6.78246865116,
+    "threshold": 0.05,
+    "percent_deviation": -1.3803955830888883,
+    "regression_changed": false
+  },
+  "job": {
+    "name": "nightly_test_run: [tuolumne, llnl-elcapitan, -N 1 -t 60m --queue=pci --exclusive --setattr=gpumode=TPX --conf=resource.rediscover=true, amg2023, +rocm caliper=mpi,time, TPX, gpumode=TPX]",
+    "id": "4309349",
+    "url": "https://lc.llnl.gov/gitlab/benchpark/benchpark/-/jobs/4309349",
+    "pipeline_id": "813439"
+  },
+  "date": "2026-12-30T00:03:12-08:00",
+  "gitSHA": "9fe125d5528cffcb0e8aa5aba498691956edc193"
+}
